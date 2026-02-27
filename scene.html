@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Moon Scene</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+
+<div class="scene">
+
+  <div class="moon" id="moon"></div>
+  <div class="sea"></div>
+  <div class="reflection"></div>
+  <div class="island"></div>
+
+  <!-- ชื่อแฟนเป็นดาว -->
+  <div class="star-name" id="starName"></div>
+
+  <!-- ตัวละคร -->
+  <div class="char" id="me"></div>
+  <div class="char her" id="her"></div>
+
+</div>
+
+<!-- ปุ่มมือถือ -->
+<div class="mobile-controls">
+  <button onclick="moveRight()">➡</button>
+</div>
+
+<audio id="music" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9c9d9c2d1b.mp3?filename=lofi-study-112191.mp3">
+</audio>
+
+<script>
+const herName="เดินไปข้างหน้านะครับ🐁";
+document.getElementById("starName").innerText=herName;
+
+/* เพลง */
+document.getElementById("music").play();
+
+/* เดิน */
+let pos=10;
+function moveRight(){
+  let me=document.getElementById("me");
+  if(pos<45){
+    pos+=2;
+    me.style.left=pos+"%";
+  }else{
+    kneel();
+  }
+}
+
+/* คุกเข่า */
+function kneel(){
+  document.getElementById("me").classList.add("kneel");
+  setTimeout(zoomMoon,1000);
+}
+
+/* ซูม + ไปหน้าจบ */
+function zoomMoon(){
+  document.getElementById("moon").style.transform="translateX(-50%) scale(2)";
+  setTimeout(()=>{
+    document.body.classList.add("fade-out");
+    setTimeout(()=>{window.location.href="final.html"},1000);
+  },2000);
+}
+</script>
+
+</body>
+</html>

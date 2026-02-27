@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Moon RPG Legend</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+
+<div class="center-screen">
+  <h1>🌙 MOON RPG LEGEND 👑</h1>
+  <p>Press Start</p>
+  <button onclick="startGame()">START</button>
+</div>
+
+<script>
+function startGame(){
+  document.body.classList.add("fade-out");
+  setTimeout(()=>{ window.location.href="scene.html"; },1000);
+}
+</script>
+
+</body>
+</html>

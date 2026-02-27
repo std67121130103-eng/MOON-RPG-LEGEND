@@ -1,0 +1,113 @@
+body{
+  margin:0;
+  overflow:hidden;
+  background:#0a0f2c;
+  font-family:monospace;
+  color:white;
+  transition:1s;
+}
+
+.fade-in{opacity:1;animation:fadeIn 1s}
+.fade-out{opacity:0;transition:1s}
+
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+.center-screen{
+  position:absolute;
+  top:40%;
+  width:100%;
+  text-align:center;
+}
+
+button{
+  padding:10px 20px;
+  background:#ff66a3;
+  border:none;
+  color:white;
+  border-radius:20px;
+}
+
+/* Scene */
+.scene{position:absolute;width:100%;height:100%}
+
+.moon{
+  position:absolute;
+  top:10%;left:50%;
+  transform:translateX(-50%);
+  width:150px;height:150px;
+  background:#fff3b0;
+  border-radius:50%;
+  box-shadow:0 0 80px #fff8c6;
+  transition:2s;
+}
+
+.sea{
+  position:absolute;
+  bottom:0;width:100%;height:45%;
+  background:linear-gradient(#0a1a4f,#07122e);
+}
+
+.reflection{
+  position:absolute;
+  top:38%;left:50%;
+  transform:translateX(-50%);
+  width:100px;height:220px;
+  background:linear-gradient(to bottom,rgba(255,243,176,.6),transparent);
+  filter:blur(10px);
+}
+
+.island{
+  position:absolute;
+  bottom:38%;left:50%;
+  transform:translateX(-50%);
+  width:250px;height:80px;
+  background:#111;
+}
+
+/* Characters */
+.char{
+  position:absolute;
+  bottom:43%;
+  width:24px;height:34px;
+  background:#ff66a3;
+  left:10%;
+  transition:.3s;
+}
+.her{
+  background:#66ccff;
+  left:70%;
+}
+.kneel{
+  height:20px;
+}
+
+/* Star Name */
+.star-name{
+  position:absolute;
+  top:20%;
+  width:100%;
+  text-align:center;
+  font-size:2rem;
+  letter-spacing:5px;
+  color:#fff;
+  text-shadow:0 0 10px white,0 0 20px #fff8c6;
+}
+
+/* Hearts */
+.heart{
+  position:absolute;
+  top:50%;
+  color:#ff4d6d;
+  animation:float 3s linear forwards;
+}
+@keyframes float{
+  to{transform:translateY(-200px);opacity:0}
+}
+
+/* Mobile */
+.mobile-controls{
+  position:absolute;
+  bottom:10px;
+  width:100%;
+  text-align:center;
+}

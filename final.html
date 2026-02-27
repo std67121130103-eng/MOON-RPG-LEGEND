@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Forever</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+
+<div class="center-screen">
+  <h1 id="finalText"></h1>
+</div>
+
+<script>
+const herName="คืนนี้พระจันทร์สวยนี้นะครับ ว่าไหม🐁";
+document.getElementById("finalText").innerHTML=
+"🌙 "+herName+"<br>คิดถึงคนฝั่งนูนเว้ย เขาจะคิดถึงเราไหมว่ะ 💖";
+
+setInterval(()=>{
+  let heart=document.createElement("div");
+  heart.className="heart";
+  heart.innerHTML="❤";
+  heart.style.left=Math.random()*100+"vw";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),3000);
+},300);
+</script>
+
+</body>
+</html>
